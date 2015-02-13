@@ -1,0 +1,1 @@
+![](https://github.com/sefakilic/coursera-repdata/blob/master/project1/figure/unnamed-chunk-6.png)
